@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DictionarySerializationGenerator", "DictionarySerializationGenerator.csproj", "{D173AFD7-6F49-4381-9B9A-C3AD11F0D270}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D173AFD7-6F49-4381-9B9A-C3AD11F0D270}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D173AFD7-6F49-4381-9B9A-C3AD11F0D270}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D173AFD7-6F49-4381-9B9A-C3AD11F0D270}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D173AFD7-6F49-4381-9B9A-C3AD11F0D270}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56D79AC5-D608-4022-8785-16793B5A1FD5}
+	EndGlobalSection
+EndGlobal
